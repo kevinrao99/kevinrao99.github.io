@@ -14,125 +14,99 @@ notes: |-
 children:
   - id: sphenacodontidae
     name: Sphenacodontidae
-    short_description: ""
+    short_description: "Non-mammalian synapsids that includes Dimetrodon"
     rank: family
     extinct: true
-    notes: |-
-      Non-mammalian synapsids that includes Dimetrodon.
   - id: therapsida
     name: Therapsida
-    short_description: ""
+    short_description: "Mammalian synapsids"
     notes: |-
       The origin of many mammalian traits, such as legs positioned underneath the body and traits consistent with being endotherms (like vascular bones)
     children:
       - id: cynodonts
         name: Cynodonts
-        short_description: ""
+        short_description: "literally \"dog tooth\", fully differentiated teeth and a big bulging-back skull"
         notes: |-
           Developed second palate in mouth, allowing chewing and breathing at the same time. Evolved the single bone mandible jaw, allowing the articular and angular bones to move and develop into parts of the mammalian ear.
         children:
           - id: mammalia
             name: Mammalia
-            short_description: ""
+            short_description: "Needs little explanation"
             notes: |-
-              Needs little explanation
+              charactierized by milk producing glands, neocortex, fur, and 3 ear bones
             children:
               - id: monotremata
                 name: Monotremata
-                short_description: ""
+                short_description: "Monotremes, egg laying mammals"
                 notes: |-
-                  Traditionally named the Prototherians, the monotremes are the egg laying mammals who nevertheless nurse their offspring with milk from the mother. The only extant monotreme species are the platypus and four species of echidna.
+                  Traditionally named the Prototherians, egg laying mammals who still nurse their offspring with milk from the mother.
+
+                  The only extant monotreme species are the platypus and four species of echidna.
               - id: theria
                 name: Theria
-                short_description: ""
+                short_description: "Therian mammals give birth to live young without a shelled egg"
                 notes: |-
-                  “Therian mammals give birth to live young without a shelled egg. This is possible thanks to key proteins called syncytins which allow exchanges between the mother and its offspring through a placenta, even rudimental ones such as in marsupials”
+                  “Birth is possible thanks to key proteins called syncytins which allow exchanges between the mother and its offspring through a placenta, even rudimental ones such as in marsupials”
                 children:
                   - id: marsupialia
                     name: Marsupialia
-                    short_description: ""
-                    notes: |-
-                      Marsupials, distinct for carrying young in a pouch.
+                    short_description: "Marsupials, distinct for carrying young in a pouch"
                   - id: placentalia
                     name: Placentalia
-                    short_description: ""
+                    short_description: "Mammals that carry the fetus in the uterus until fairly late in development"
                     notes: |-
-                      Mammals that carry the fetus in the uterus until fairly late in development. Though marsupials also use a placenta, the placental mammals use it for much longer.
+                      Though marsupials also use a placenta, the placental mammals use it for much longer.
                     children:
                       - id: atlantogenata
                         name: Atlantogenata
-                        short_description: ""
+                        short_description: "\"born around the atlantic ocean\", monophyly is supported by genetic evidence, diverged about 90 mya"
                         children:
                           - id: afrotheria
                             name: Afrotheria
-                            short_description: ""
-                            notes: |-
-                              Clade of animals of African origin, which don't necessarily look alike. Includes elephants, sea cows, and aardvarks.
+                            short_description: "Clade of animals of African origin, which don't necessarily look alike. Includes elephants, sea cows, and aardvarks"
                           - id: xenarthra
                             name: Xenarthra
-                            short_description: ""
-                            notes: |-
-                              Emerged in South America in the Paleocene era (59 mya) and includes sloths, anteaters, armadillos. Slowest metabolisms out of all therians.
+                            short_description: "Emerged in South America in the Paleocene era (59 mya) and includes sloths, anteaters, armadillos. Slowest metabolisms out of all therians"
                       - id: boreoeutheria
                         name: Boreoeutheria
-                        short_description: ""
-                        notes: |-
-                          Common ancestor was 100-90 mya (some say 65 mya). Most males have scrotums.
+                        short_description: "Common ancestor was 100-90 mya (some say 65 mya). Most males have scrotums"
                         children:
                           - id: euarchontoglires
                             name: Euarchontoglires
-                            short_description: ""
-                            notes: |-
-                              Rodents, lagomorphs (rabbits), tree shrews, colugos, primates!
+                            short_description: "Rodents, lagomorphs (rabbits), tree shrews, colugos, primates"
                           - id: laurasiatheria
                             name: Laurasiatheria
-                            short_description: ""
-                            notes: |-
-                              Originated on Laurasia, discovered only due to similar gene sequences but not similar anatomy.
+                            short_description: "Originated on Laurasia, discovered only due to similar gene sequences but not similar anatomy"
                             children:
                               - id: eulipotyphla
                                 name: Eulipotyphla
-                                short_description: ""
-                                notes: |-
-                                  Hedgehogs, moles
+                                short_description: "Hedgehogs, moles"
                               - id: scrotifera
                                 name: Scrotifera
-                                short_description: ""
-                                notes: |-
-                                  Clade established based on genetics
+                                short_description: "Clade established based on genetics, literally scrotum bearers even though not all scrotums are in here"
                                 children:
                                   - id: chiroptera
                                     name: Chiroptera
                                     short_description: "Bats"
                                   - id: ferungulata
                                     name: Ferungulata
-                                    short_description: ""
-                                    notes: |-
-                                      Ferae and Ungulates
+                                    short_description: "Ferae and Ungulates"
                                     children:
                                       - id: ferae
                                         name: Ferae
-                                        short_description: ""
+                                        short_description: "just groups together carnivora and pholidota"
                                         children:
                                           - id: pholidota
                                             name: Pholidota
-                                            short_description: ""
-                                            notes: |-
-                                              pangolins
+                                            short_description: "pangolins"
                                           - ref: carnivora
                                       - id: euungulata
                                         name: Euungulata
-                                        short_description: ""
-                                        notes: |-
-                                          Ungulates - Hooved animals
+                                        short_description: " Ungulates - Hooved animals"
                                         children:
                                           - id: perissodactyla
                                             name: Perissodactyla
-                                            short_description: ""
+                                            short_description: "Odd-toed ungulates - equines, rhinos"
                                             notes: |-
-                                              Odd-toed ungulates
-
-                                              Equines, rhinos
-
                                               hindgut fermenters (not ruminants) in that they have a cecum
                                           - ref: cetartiodactyla

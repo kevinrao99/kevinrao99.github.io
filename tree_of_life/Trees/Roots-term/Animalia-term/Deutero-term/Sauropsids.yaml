@@ -91,10 +91,8 @@ children:
                               For respiration, crocodillians have a diaphragm analogous to the mammalian diaphragm.
                           - id: avemetatarsalia
                             name: Avemetatarsalia
-                            short_description: "Known for the “advanced mesotarsal” ankle, which allows for much greater mobility while walking"
+                            short_description: "aka Ornithodira, known for the “advanced mesotarsal” ankle, which allows for much greater mobility while walking"
                             notes: |-
-                              aka Ornithodira
-
                               Also known for feather-like fibrous structures in the skin. Complete lack of Osteoderms, unlike in crocodiles.
                             children:
                               - id: pterosauromorpha
@@ -104,18 +102,6 @@ children:
                                 notes: |-
                                   Evolved flight independently of birds
                               - ref: dinosauria
-                                name: Dinosauria
-                                short_description: "All dinosaurs and modern-day birds"
-                                notes: |-
-                                  <mark class="highlight-green">Became the dominant vertebrates after the Triassic-Jurassic extinction event.</mark> They were probably active and had a warm blooded metabolism. The <mark>synapomorphies</mark> of dinosaurs:
-
-                                  Radius shorter than 80% of the humerus
-
-                                  (Many more on the wikipedia page)
-
-                                  Eoraptor, <mark class="highlight-green">a small bipedal predator dinosaur from mid Triassic 231 mya</mark>, is believed to be close to the common ancestor of all dinosaurs.
-
-                                  Dinosaurs started out fairly homogeneous but <mark class="highlight-green">began to get strongly differentiated wrt landmass shifts as Pangaea broke up in the early Cretaceous.</mark>
                   - id: testudines
                     name: Testudines
                     short_description: "Turtles"

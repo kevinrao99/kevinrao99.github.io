@@ -1,8 +1,16 @@
 id: dinosauria
 name: Dinosauria
-short_description: ""
+short_description: "All dinosaurs and modern-day birds"
 notes: |-
-  Dinosaurs and modern-day birds.
+  <mark class="highlight-green">Became the dominant vertebrates after the Triassic-Jurassic extinction event.</mark> They were probably active and had a warm blooded metabolism. The <mark>synapomorphies</mark> of dinosaurs:
+
+  Radius shorter than 80% of the humerus
+
+  (Many more on the wikipedia page)
+
+  Eoraptor, <mark class="highlight-green">a small bipedal predator dinosaur from mid Triassic 231 mya</mark>, is believed to be close to the common ancestor of all dinosaurs.
+
+  Dinosaurs started out fairly homogeneous but <mark class="highlight-green">began to get strongly differentiated wrt landmass shifts as Pangaea broke up in the early Cretaceous.</mark>
 children:
   - id: ornithischia
     name: Ornithischia
@@ -13,7 +21,7 @@ children:
     children:
       - id: heterodontosauridae
         name: Heterodontosauridae
-        short_description: ""
+        short_description: "rare fossils, canine-like tusks, less than 2 meters long"
         extinct: true
       - id: thyreophora
         name: Thyreophora
@@ -32,22 +40,22 @@ children:
             extinct: true
       - id: neornithischia
         name: Neornithischia
-        short_description: ""
+        short_description: "thicker layer of asymmetrical enamel on lower teeth and made for chewing plants"
         extinct: true
         children:
           - id: ornithopoda
             name: Ornithopoda
-            short_description: ""
+            short_description: "\"bird feet\" dinosaurs, advanced chewing apparatus"
             extinct: true
             notes: |-
               Evolved chewing with skull flexibility and many teeth. They had a mandibular fenestra.
             children:
               - id: hadrosauridae
                 name: Hadrosauridae
-                short_description: ""
+                short_description: "Duck billed dinosaurs"
                 extinct: true
                 notes: |-
-                  Duck billed dinosaurs, large quadruped herbivores whose teeth merged together into “dental batteries”. They usually walked on four legs but were able to walk on two. From fossilized impressions of their skin, we have determined that hadrosaurs were scaly instead of feathered like some other dinosaurs.
+                  large quadruped herbivores whose teeth merged together into “dental batteries”. They usually walked on four legs but were able to walk on two. From fossilized impressions of their skin, we have determined that hadrosaurs were scaly instead of feathered like some other dinosaurs.
 
                   Based on the pattern of scratches on hadrosaur teeth it was once believed that they were grazers instead of browsers, but fossilized stomach contents seem to contradict this and we're still not sure.
 
@@ -57,119 +65,113 @@ children:
                 children:
                   - id: lambeosaurinae
                     name: Lambeosaurinae
-                    short_description: ""
+                    short_description: "Hadrosaurs with a hollow head crest"
                     extinct: true
                     notes: |-
-                      These were the ones with a hollow head crest. These crests could have been used to make sounds, but it's not clear. Parasaurolophus was in this category
+                      Head crests could have been used to make sounds, but it's not clear. Parasaurolophus was in this category
                   - id: saurolophinae
                     name: Saurolophinae
-                    short_description: ""
+                    short_description: "Solid head crests or absent head crests"
                     extinct: true
-                    notes: |-
-                      Solid head crests or absent head crests.
               - id: iguanodon
                 name: Iguanodon
-                short_description: ""
+                short_description: "Large herbivores with distinctive thumb spikes"
                 extinct: true
                 notes: |-
-                  Large herbivores with distinctive thumb spikes. “Together with Megalosaurus and Hylaeosaurus, it was one of the three genera originally used to define Dinosauria.” Originally believed to be quadrupedal with the thumb spike as a horn nose.
+                  “Together with Megalosaurus and Hylaeosaurus, it was one of the three genera originally used to define Dinosauria.” Originally believed to be quadrupedal with the thumb spike as a horn nose.
           - id: marginocephalia
             name: Marginocephalia
-            short_description: ""
+            short_description: "Characterized by cranial growth"
             extinct: true
-            notes: |-
-              Characterized by cranial growth
             children:
               - id: pachycephalosauria
                 name: Pachycephalosauria
-                short_description: ""
+                short_description: "thick skulled lizards"
                 extinct: true
                 notes: |-
-                  Etymology - “thick skulled lizards”. Small (2-3 meters tall) bipeds with a domed or knobby skull. They also had remarkably good vision and smell.
+                  Small (2-3 meters tall) bipeds with a domed or knobby skull. They also had remarkably good vision and smell.
 
                   The main theory for the domed heads is that they headbutted like modern day rams or bison, and this is supported by “vertebral articulations” resulting in a rigid spine and strong neck muscles. However, evidence shows that the pachycephalosaurs didn't hold their spine in a straight shape and a domed head would make direct hits hard, so there are also theories that the ram was used just for defense or the pachycephalosaurs butted each others' flanks instead.
 
                   More recent analysis shows that many of the domes have signs of experiencing osteomyelitis, an infection of the bone from penetrative trauma or injury to the flesh covering the bone. The incidence of this evidence is so regular that people believe this means the pachycephalosaurs used their dome heads in intra species combat.
               - id: ceratopsia
                 name: Ceratopsia
-                short_description: ""
+                short_description: "Herbivorous and beaked dinosaurs with a neck frill and often horns"
                 extinct: true
                 notes: |-
-                  Herbivorous and beaked dinosaurs with a neck frill and often horns. In addition to defense, the frills may have been used for display or heat regulation.
+                  In addition to defense, the frills may have been used for display or heat regulation.
 
                   Rostral bone in the upper jaw is unique to Ceratopsids
   - id: saurischia
     name: Saurischia
-    short_description: ""
+    short_description: "Lizard hipped dinosaurs"
     notes: |-
-      Lizard hipped dinosaurs; the pubis points perpendicularly forward away from the ischium.
+      The pubis points perpendicularly forward away from the ischium.
     children:
       - id: theropoda
         name: Theropoda
-        short_description: ""
+        short_description: "All bipedal, mostly carnivorous dinosaurs, characterized by hollow bones and three clawed toes on each limb"
         notes: |-
-          All bipedal, mostly carnivorous dinosaurs.
+          First appeared in the late triassic 231 mya and was most of the carnivores from early jurassic to end of cretaceous
         children:
+          - id: dilophosauridae
+            name: Dilophosauridae
+            short_description: "2 crested lizards"
+            notes: |-
+              did not have a frill and could not spit venom, these were fictional and added in jurassic park movie
+            extinct: true
           - id: ceratosauria
             name: Ceratosauria
-            short_description: ""
+            short_description: "Shortened forelimbs and elaborately horned skulls"
             extinct: true
-            notes: |-
-              Shortened forelimbs and elaborately horned skulls.
           - id: tetanurae
             name: Tetanurae
-            short_description: ""
+            short_description: "Stiff tailed Theropods"
             notes: |-
-              Stiff tailed Theropods which <mark class="highlight-green">diverged from the Ceratorsaurs in the late Triassic.</mark> Shared features include air sac based lung systems that are similar to those of modern day birds and an advanced circulatory system. “Other tetanuran characterizing features include the absence of the fourth digit of the hand, placement of the maxillary teeth anterior to the orbit, a strap-like scapula, maxillary fenestrae, and stiffened tails.”
+              <mark class="highlight-green">diverged from the Ceratorsaurs in the late Triassic.</mark> Shared features include air sac based lung systems that are similar to those of modern day birds and an advanced circulatory system. “Other tetanuran characterizing features include the absence of the fourth digit of the hand, placement of the maxillary teeth anterior to the orbit, a strap-like scapula, maxillary fenestrae, and stiffened tails.”
             children:
               - id: megaraptora
                 name: Megaraptora
-                short_description: ""
+                short_description: "Hand snatchers"
                 extinct: true
                 notes: |-
-                  Hand snatchers. Group with a very controversial placement in the tree of life.
+                  this group has a very controversial placement in the tree of life.
               - id: carnosauria
                 name: Carnosauria
-                short_description: ""
+                short_description: "Clade including allosauroidea and megalosauroidea"
                 extinct: true
+                notes: |-
+                  some of the phylogeny around here is debated and maybe not accurate in this tree of life. It's likely that carnosaurs are sister to coelurosaurs but relationship between megalosaurs/spinosaurs and allosaurs is debated
                 children:
                   - id: spinosauridae
                     name: Spinosauridae
-                    short_description: ""
+                    short_description: "Large bipedal carnivores with crocodilian like skulls and a large back sail. Includes the species Baryonyx and Spinosaurus."
                     extinct: true
                     notes: |-
-                      Large bipedal carnivores with crocodilian like skulls and a large back sail. Includes the species Baryonyx and Spinosaurus.
-
                       Lots of evidence that they were semiaquatic. Their teeth were long, conical, and not serrated which is good for grabbing hold of slippery prey such as fish instead of cutting through flesh. The tips of their jaws fan out (“rosette”) and the nostrils are higher on the snout, suggesting they hunted with their snout semi submerged. Their snouts also have openings similar to those on the snouts of crocodiles to house pressure receptors, which greatly enhance their ability to detect movement in water.
                   - id: allosauroidea
                     name: Allosauroidea
-                    short_description: ""
+                    short_description: "medium to large bipedal carnivorous theropods"
                     extinct: true
               - id: coelurosauria
                 name: Coelurosauria
-                short_description: ""
-                notes: |-
-                  Feathered Theropods
+                short_description: "Feathered Theropods"
                 children:
                   - id: tyrannosauroidea
                     name: Tyrannosauroidea
-                    short_description: ""
+                    short_description: "Tyrannosaurus and close relatives"
                     extinct: true
-                    notes: |-
-                      Tyrannosaurus and close relatives
                   - id: ornithomimosauria
                     name: Ornithomimosauria
-                    short_description: ""
+                    short_description: "\"ostrich mimics\""
                     extinct: true
-                    notes: |-
-                      “Ostrich mimics”.
                   - id: maniraptora
                     name: Maniraptora
-                    short_description: ""
+                    short_description: "clade of birds and non-avian dinosaurs more closely related to birds than ornithomimus"
                     children:
                       - id: oviraptorosauria
                         name: Oviraptorosauria
-                        short_description: ""
+                        short_description: "egg thief lizards - feathered bipedal maniraptors with a short beaked skull and sometimes bony crests"
                         extinct: true
                       - id: paraves
                         name: Paraves
@@ -205,9 +207,7 @@ children:
                             extinct: true
                           - id: avialae
                             name: Avialae
-                            short_description: ""
-                            notes: |-
-                              Birds
+                            short_description: "Birds and closest relative dinosaurs"
       - id: sauropodomorpha
         name: Sauropodomorpha
         short_description: ""

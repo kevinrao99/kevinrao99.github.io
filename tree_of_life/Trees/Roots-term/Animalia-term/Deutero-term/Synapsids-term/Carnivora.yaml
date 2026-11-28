@@ -4,70 +4,68 @@ short_description: "Carnivorans"
 children:
   - id: feliformia
     name: Feliformia
-    short_description: ""
+    short_description: "cat-like carnivorans"
   - id: carniformia
     name: Carniformia
-    short_description: ""
+    short_description: "dog-like carnivorans"
     children:
+      - id: amphicyonidae
+        name: Amphicyonidae
+        short_description: "extinct bear-dogs appearing in north america 35 mya and disappeared around 9 mya"
+        extinct: true
       - id: canoidea
         name: Canoidea
-        short_description: ""
+        short_description: "everything else"
         children:
           - id: cynoidea
             name: Cynoidea
-            short_description: ""
+            short_description: "basically just Canidae, and generally treated as such (monophyletic higher taxon containing only canidae)"
             children:
               - id: canidae
                 name: Canidae
-                short_description: ""
-                notes: |-
-                  Dogs
+                short_description: "Dogs"
           - id: arctoidea
             name: Arctoidea
-            short_description: ""
+            short_description: "clade of all non-dog dog-like carnivorans"
             children:
               - id: ursoidea
                 name: Ursoidea
-                short_description: ""
+                short_description: "Superfamily of bears and immediate extinct relatives"
                 children:
                   - id: ursidae
                     name: Ursidae
-                    short_description: ""
-                    notes: |-
-                      Bears
+                    short_description: "Bears"
                   - id: hemicyonidae
                     name: Hemicyonidae
-                    short_description: ""
+                    short_description: "dog bears that were around 34 - 5 mya"
                     extinct: true
+                    notes: |-
+                      only stood on their toes (digitigrade stance)
               - id: mustelidae
                 name: Mustelidae
-                short_description: ""
+                short_description: "mustelids, largest family in caniforms. typically small animals with long bodies, short legs and ears and heads, thick fur"
                 children:
                   - id: pinnipedia
                     name: Pinnipedia
-                    short_description: ""
+                    short_description: "seals, broadly"
                     children:
                       - id: phocidae
                         name: Phocidae
-                        short_description: ""
-                        notes: |-
-                          Earless seals
+                        short_description: "Earless seals, aka true seals"
                       - id: otarioidea
                         name: Otarioidea
-                        short_description: ""
+                        short_description: "superfamily"
                         children:
                           - id: odobenidae
                             name: Odobenidae
-                            short_description: ""
-                            notes: |-
-                              Walruses
+                            short_description: "Walruses"
                           - id: otariidae
                             name: Otariidae
-                            short_description: ""
+                            short_description: "Eared seals"
                             notes: |-
-                              Eared seals
+                              stronger pecs compared to Phocids (earless “true” seals), ability to turn hind fins forward to walk on them.
 
-                              stronger pecs compared to Phocids (earless “true” seals), ability to turn hind fins forward to walk on them. Includes sea lions roughly on the branches off the line and fur seals as a monophyletic subfamily. More semiaquatic.
+                              Includes sea lions roughly on the branches off the line and fur seals as a monophyletic subfamily. More semiaquatic.
                   - id: musteloidea
                     name: Musteloidea
-                    short_description: ""
+                    short_description: "sister group to pinnipeds that is the weasel superfamily"
