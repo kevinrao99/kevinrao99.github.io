@@ -119,11 +119,18 @@
       border: 0;
       background: transparent;
       color: #245c98;
-      font-family: ui-monospace, monospace;
+      font: inherit;
       font-size: 0.875rem;
       text-align: left;
       overflow-wrap: anywhere;
       cursor: pointer;
+    }
+    .tree-search-result-id { display: block; font-family: ui-monospace, monospace; }
+    .tree-search-result-description {
+      display: block;
+      margin-top: 0.2rem;
+      color: #555;
+      line-height: 1.4;
     }
     .tree-search-result:hover { background: #e4effa; }
     .tree-search-result:focus-visible { outline-offset: -3px; }

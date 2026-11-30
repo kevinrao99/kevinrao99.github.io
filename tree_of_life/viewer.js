@@ -455,7 +455,7 @@
     }
 
     const searchEntries = new Map([...index].map(([id, node]) => [id, {
-      id, fields: [id, ...textFields(node)]
+      id, shortDescription: node.short_description || '', fields: [id, ...textFields(node)]
     }]));
     // Ref metadata belongs to the same searchable ID, rather than a duplicate result.
     for (const node of nodes) {
@@ -481,7 +481,16 @@
         const button = document.createElement('button');
         button.type = 'button';
         button.className = 'tree-search-result';
-        button.textContent = entry.id;
+        const id = document.createElement('span');
+        id.className = 'tree-search-result-id';
+        id.textContent = entry.id;
+        button.append(id);
+        if (entry.shortDescription.trim()) {
+          const description = document.createElement('span');
+          description.className = 'tree-search-result-description';
+          description.textContent = entry.shortDescription;
+          button.append(description);
+        }
         button.title = `Reveal ${entry.id} in the tree`;
         button.addEventListener('click', () => revealNode(entry.id));
         item.append(button);
