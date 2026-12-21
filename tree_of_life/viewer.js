@@ -79,6 +79,11 @@
     const sourceFiles = new Map();
     const fileRoots = new Map();
 
+    // A "rest" item is an unindexed branch whose value is its list of children.
+    function childrenOf(node) {
+      return node.rest ?? node.children ?? [];
+    }
+
     function register(node, file, ancestors = new Set()) {
       if (!node || typeof node !== 'object' || Array.isArray(node)) {
         throw new Error(`${file}: every tree node must be a mapping.`);
@@ -92,6 +97,14 @@
       if (node.children !== undefined && !Array.isArray(node.children)) {
         throw new Error(`${file}: children must be a list.`);
       }
+      if (node.rest !== undefined && (!Array.isArray(node.rest) || Object.keys(node).length !== 1)) {
+        throw new Error(`${file}: rest must be a list of children with no other fields on the same item.`);
+      }
+      const children = childrenOf(node);
+      if (children.length === 1 && children[0]?.rest !== undefined) {
+        const parent = node.id || node.ref || node.name || (node.rest ? 'a sister clade' : 'an unnamed branch');
+        throw new Error(`${file}: rest cannot be the only child of ${parent}. Add a sibling or move its children up one level.`);
+      }
       if (node.id) {
         if (index.has(node.id)) throw new Error(`${file}: duplicate ID ${node.id}.`);
         index.set(node.id, node);
@@ -100,7 +113,7 @@
       nodes.push(node);
       sourceFiles.set(node, file);
       const path = new Set(ancestors).add(node);
-      for (const child of node.children || []) register(child, file, path);
+      for (const child of children) register(child, file, path);
     }
 
     for (const { file, text } of documents) {
@@ -119,7 +132,7 @@
       if (checked.has(node)) return;
       const next = new Set(path).add(node);
       if (node.ref && index.has(node.ref)) checkBranches(index.get(node.ref), next);
-      for (const child of node.children || []) checkBranches(child, next);
+      for (const child of childrenOf(node)) checkBranches(child, next);
       checked.add(node);
     }
     for (const node of nodes) checkBranches(node);
@@ -132,13 +145,13 @@
         parts.push(current);
       }
       return {
-        name: parts.find(part => part.name !== undefined)?.name || '',
+        name: node.rest ? 'Sister clade' : parts.find(part => part.name !== undefined)?.name || '',
         extinct: parts.some(part => part.extinct === true),
         // Blank descriptions on refs inherit the first nonempty target description.
         shortDescription: parts.find(part => part.short_description?.trim())?.short_description || '',
         // Repeated notes on a ref and its target are shown once; distinct notes remain.
         notes: [...new Set(parts.map(part => part.notes).filter(Boolean))],
-        children: parts.flatMap(part => part.children || []),
+        children: parts.flatMap(childrenOf),
         missing: Boolean(current.ref && !index.has(current.ref))
       };
     }
@@ -147,6 +160,16 @@
       const target = index.get(source.ref);
       return target && sourceFiles.get(target) !== sourceFiles.get(source)
         ? sourceFiles.get(target) : null;
+    }
+
+    function expandSisterClades(children, views) {
+      while (children.length === 2) {
+        const sisters = children.filter(child => child.rest);
+        if (sisters.length !== 1) break;
+        const [sister] = sisters;
+        views.get(sister).expandChildren();
+        children = sister.rest;
+      }
     }
 
     let serial = 0;
@@ -164,6 +187,7 @@
       views.set(source, view);
       const name = document.createElement('span');
       name.className = 'node-name';
+      if (source.rest) name.classList.add('node-sister');
       name.textContent = node.name;
       if (node.extinct) {
         const marker = document.createElement('span');
@@ -223,14 +247,22 @@
           button.setAttribute('aria-pressed', String(open));
         }
 
-        setOpen(enabled && initiallyOpen);
-        button.addEventListener('click', () => setOpen(panel.hidden));
+        function toggle(open) {
+          setOpen(open);
+          if (open && label === 'children') expandSisterClades(node.children, views);
+        }
+
+        toggle(enabled && initiallyOpen);
+        button.addEventListener('click', () => toggle(panel.hidden));
+        // Search and the loop above open one level at a time.
         return () => setOpen(enabled);
       }
 
-      addToggle('notes', notes, node.notes.length > 0, () => {
-        for (const text of node.notes) appendNotes(notes, text);
-      });
+      if (!source.rest) {
+        addToggle('notes', notes, node.notes.length > 0, () => {
+          for (const text of node.notes) appendNotes(notes, text);
+        });
+      }
       if (continuationFile) {
         const button = addIconButton('children');
         const label = rootName(continuationFile);
