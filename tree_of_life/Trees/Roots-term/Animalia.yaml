@@ -10,6 +10,8 @@ children:
     notes: |-
       unspecialized cells - 2 thin layers with a mesohyl (formerly mesoglea, but unlike mesoglea there is a lot of cellular activity) matrix between, and unspecialized cells can differentiate and move around in the mesohyl
       no nervous system, just pump water through the body
+
+      Anoxycalyx joubini is a species of sponge with 18000 year old individuals. lives in antarctica in really cold water and grows to 1.5 meters in height and diameter. It is a "single organism alive for 18000 years" in the sense that sponges are a continuous living tissue network that is constantly replacing itself, and in this case perhaps nothing interrupted a sponge's self-replacing for that many years and its constitution is very simple with few points of organism-wide failure. But it's not a colony like coral, it's considered one organism.
   - id: eumetazoa
     name: Eumetazoa
     short_description: "Organisms with true tissues that separate into germ layers"

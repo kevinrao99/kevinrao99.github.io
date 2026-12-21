@@ -44,6 +44,8 @@ children:
                 short_description: "fully aquatic marine mammals including whales dolphins porpoises"
                 notes: |-
                   There is a long line of extinct ancestors, including Basilosaurus, that branch off before the division of Cetaceans into the toothed and baleen whales
+
+                  exclusively carnivorous diet
                 children:
                   - id: mysticeti
                     name: Mysticeti
@@ -53,3 +55,33 @@ children:
                     short_description: "Toothed whales, including sperm whales"
                     notes: |-
                       “Olfactory lobes of the brain and olfactory nerves are absent in all toothed whales, indicating that they have no sense of smell.”
+
+                      toothed whales have echolocation
+                    children:
+                      - id: physeteroidae
+                        name: Physeteroidae
+                        short_description: "Sperm whales"
+                        notes: |-
+                          includes the subfamily Kogiidae which is dwarf sperm whales
+
+                          name is shortened from spermaceti whale, where spermaceti is the white fat in its head that people thought was sperm. this helps with sound generation
+
+                          mog orcas as adults and have no natural predators, but calves sometimes get hunted by orcas
+
+                          routinely dive 800 meters deep using echolocation (230db) to hunt squid and stay under for over an hour
+
+                          sleep vertically
+
+                          largest brain, cerebrum is the biggest both in size and relative size, complex vocalization
+                      - rest:
+                        - id: palatanistidae
+                          name: Palatanistidae
+                        - rest:
+                          - id: ziphiidae
+                            name: Ziphiidae
+                            short_description: "Beaked whales"
+                          - rest:
+                            - id: delphinoidea
+                              name: Delphinoidea
+                            - id: inioidea
+                              name: Inioidea
