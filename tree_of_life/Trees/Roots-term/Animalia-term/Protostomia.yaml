@@ -4,3 +4,31 @@ short_description: "First opening in the blastula becomes the mouth, and blastul
 rank: superphylum
 notes: |-
   digestive tract development is more diverse than for deuterostomes
+children:
+  - id: ecdysozoa
+    name: Ecdysozoa
+    short_description: "arthropoda, nematoda, and some other small phyla"
+    children:
+      - id: scalidophora
+        name: Scalidophora
+        short_description: "Some random worms and things incl penis worm hehe"
+      - id: cryptovermes
+        name: Cryptovermes
+        short_description: "nematoida + panarthropoda"
+        children:
+          - id: nematoida
+            name: Nematoida
+          - id: panarthropoda
+            name: Panarthropoda
+            short_description: "clade of animals with segmented body, ladder like ventral nervous system, paired appendages on body segments"
+            notes: |-
+              Ventral nerve chord is part of the central nervous system in animals that have it
+            children:
+              - id: tactopoda
+                name: Tactopoda
+                short_description: "sbgrouping of panarthropoda supported by mitochondrial gene arrangements and segmented ganglia, shared by arthropods and tardigrades"
+              - id: onychophora
+                name: Onychophora
+  - id: spiralia
+    name: Spiralia
+    short_description: "molluscs, annelids, and others"

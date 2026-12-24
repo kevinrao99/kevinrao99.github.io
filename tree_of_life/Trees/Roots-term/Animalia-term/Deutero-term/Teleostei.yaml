@@ -12,21 +12,22 @@ notes: |-
 children:
   - id: eloposteoglossocephala
     name: Eloposteoglossocephala
-    short_description: ""
+    short_description: "Contains Osteoglossomorpha and Elopomorpha"
     notes: |-
-      Contains Osteoglossomorpha and Elopomorpha
-
-      The former includes the bony tongue fish that we often see in chinese restaurant fish tanks
+      The former includes the bony tongue fish that we often see in chinese restaurant fish tanks (arowana)
+    children:
+      - id: osteoglossomorpha
+        name: Osteoglossomorpha
+      - id: elopomorpha
+        name: Elopomorpha
   - id: clupeocephala
     name: Clupeocephala
-    short_description: ""
+    short_description: "Everything else"
     children:
       - id: otocephala
         name: Otocephala
-        short_description: ""
+        short_description: "incl. herring, pirhanas, betas, catfish, electric eels"
         notes: |-
-          incl. herring, pirhanas, betas, catfish, electric eels
-
           Named for having a hearing link? from swim bladder to inner ear.
       - id: euteleostei
         name: Euteleostei
