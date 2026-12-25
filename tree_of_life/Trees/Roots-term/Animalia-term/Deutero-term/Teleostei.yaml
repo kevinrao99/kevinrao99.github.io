@@ -22,7 +22,7 @@ children:
         name: Elopomorpha
   - id: clupeocephala
     name: Clupeocephala
-    short_description: "Everything else"
+    short_description: "Everything else - otocephala and euteleostei split 240mya"
     children:
       - id: otocephala
         name: Otocephala
@@ -31,49 +31,82 @@ children:
           Named for having a hearing link? from swim bladder to inner ear.
       - id: euteleostei
         name: Euteleostei
-        short_description: ""
         children:
-          - id: teleostei-unnamed-1
-            short_description: ""
-            notes: |-
-              Several branches off: Lepidogalaxii (salamanderfish), Procanthopterygii (salmon, trout, pike), Stomiati (smelt), Ateleopodia (jellynoses), Aulopa (lizardfish), Scopelomorpha (lanternfish)
-          - id: acanthomorpha
-            name: Acanthomorpha
-            short_description: ""
-            notes: |-
-              Teleost fishes with spiny ray fins, contains 1/3 of fish species. Hollow unsegmented spines anterior of the dorsal and anal fins. Also rostal cartilage that lets the fish extend its jaws particularly far
-            children:
-              - id: teleostei-unnamed-2
-                short_description: ""
+          - id: lepidogalaxii
+            name: Lepidogalaxii
+            short_description: "salamanderfish"
+          - rest:
+            - id: protacanthopterygii
+              name: Protacanthopterygii
+              children:
+                - id: argentiniformes
+                  name: Argentiniformes
+                  short_description: "marine smelts"
+                - rest:
+                  - id: galaxiiformes
+                    name: Galaxiiformes
+                    short_description: "galaxias, mudfishes"
+                  - rest:
+                    - id: esociformes
+                      name: Esociformes
+                      short_description: "pike"
+                    - id: salmoniformes
+                      name: Salmoniformes
+                      short_description: "salmon, trout"
+            - rest:
+              - id: stomiati
+                name: Stomiati
+                short_description: "smelt, dragonfish (kinda random pairing)"
+              - id: neoteleostei
+                name: Neoteleostei
                 children:
-                  - id: lampripterygii
-                    name: Lampripterygii
-                    short_description: ""
-                  - id: paracanthopterygii
-                    name: Paracanthopterygii
-                    short_description: ""
-              - id: teleostei-unnamed-3
-                short_description: ""
-                children:
-                  - id: polymixiipterygii
-                    name: Polymixiipterygii
-                    short_description: ""
-                  - id: acanthopterygii
-                    name: Acanthopterygii
-                    short_description: ""
+                  - id: ateleopodia
+                    name: Ateleopodia
+                    short_description: "jellynoses"
+                  - id: eurypterygia
+                    name: Eurypterygia
                     children:
-                      - id: berycimorphaceae
-                        name: Berycimorphaceae
-                        short_description: ""
-                      - id: teleostei-unnamed-4
-                        short_description: ""
+                      - id: aulopa
+                        name: Aulopa
+                        short_description: "lizardfish"
+                      - id: ctenosquamata
+                        name: Ctenosquamata
                         children:
-                          - id: holocentrimorphaceae
-                            name: Holocentrimorphaceae
+                          - id: scopelomorpha
+                            name: Scopelomorpha
+                            short_description: "lanternfish"
+                          - id: acanthomorpha
+                            name: Acanthomorpha
                             short_description: ""
-                          - id: teleostei-unnamed-5
-                            short_description: ""
+                            notes: |-
+                              Teleost fishes with spiny ray fins, contains 1/3 of fish species. Hollow unsegmented spines anterior of the dorsal and anal fins. Also rostal cartilage that lets the fish extend its jaws particularly far
                             children:
-                              - id: percomorpha
-                                name: Percomorpha
-                                short_description: ""
+                              - id: teleostei-unnamed-2
+                                short_description: "provisional unnamed disputed branch"
+                                children:
+                                  - id: lampripterygii
+                                    name: Lampripterygii
+                                    short_description: "Oarfish, opah, ribbonfish"
+                                  - id: paracanthopterygii
+                                    name: Paracanthopterygii
+                                    short_description: ""
+                              - id: teleostei-unnamed-3
+                                short_description: "provisional unnamed other disputed branch"
+                                children:
+                                  - id: polymixiipterygii
+                                    name: Polymixiipterygii
+                                    short_description: "beardfish - deep sea fish with barbels on their mouths that look like a beard"
+                                  - id: acanthopterygii
+                                    name: Acanthopterygii
+                                    short_description: ""
+                                    children:
+                                      - id: berycimorphaceae
+                                        name: Berycimorphaceae
+                                        short_description: ""
+                                      - rest:
+                                        - id: holocentrimorphaceae
+                                          name: Holocentrimorphaceae
+                                          short_description: "squirrelfish, soldier fish"
+                                        - id: percomorpha
+                                          name: Percomorpha
+                                          short_description: ""
